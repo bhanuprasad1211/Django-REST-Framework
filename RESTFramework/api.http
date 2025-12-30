@@ -1,0 +1,116 @@
+GET http://127.0.0.1:8000/products/ HTTP/1.1
+
+###
+
+GET http://127.0.0.1:8000/products/2 HTTP/1.1
+
+###
+
+GET http://127.0.0.1:8000/products/info/ HTTP/1.1
+
+###
+
+DELETE  http://127.0.0.1:8000/products/16 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2OTM3NzU4LCJpYXQiOjE3NjY5Mzc0NTgsImp0aSI6ImQ2Njc5MTkxZGMzNzQ2MzA5NTdjYmU2MDBlODJjYjZlIiwidXNlcl9pZCI6IjEifQ.Z2ChJaUqsutw5mOJWpxsCNJLGgInj7IcW30lPf6Hxrg
+
+
+###
+PUT  http://127.0.0.1:8000/products/3 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2OTk4NTcyLCJpYXQiOjE3NjY5OTgyNzIsImp0aSI6IjE1MTk0N2U3MDM2MTRmMDhiOTdhNDY2NjUyNDRiYzRhIiwidXNlcl9pZCI6IjIifQ.FxKmHWxyCsOAYx8LDz60Qug4wBTwmeGLkFBHcFCHuGk
+
+{
+  "name":"Realme 8 ",
+  "price":34,
+  "stock":3,
+  "description":"This is good product" 
+}
+
+###
+
+POST  http://127.0.0.1:8000/orders/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY2OTk4NTcyLCJpYXQiOjE3NjY5OTgyNzIsImp0aSI6IjE1MTk0N2U3MDM2MTRmMDhiOTdhNDY2NjUyNDRiYzRhIiwidXNlcl9pZCI6IjIifQ.FxKmHWxyCsOAYx8LDz60Qug4wBTwmeGLkFBHcFCHuGk
+
+{
+  "name":"Earbuds 5",
+  "price":34,
+  "stock":3,
+  "description":"This is amazing post" 
+}
+
+###
+
+POST  http://127.0.0.1:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username":"admin",
+    "password":"test"
+}
+
+###
+
+GET http://127.0.0.1:8000/user-orders/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDI0NTA0LCJpYXQiOjE3NjcwMjQyMDQsImp0aSI6IjZiNmY4NzMxMTQxZjRhOTQ5NTg4ZDJjN2ZmZWRjMmZmIiwidXNlcl9pZCI6IjIifQ.6T6xvWnOhIZlapyn65lxb4eYQYXeJvt9bAKWVB6IBYc
+
+###
+
+GET http://127.0.0.1:8000/orders HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDI2MTA3LCJpYXQiOjE3NjcwMjU4MDcsImp0aSI6IjkwNjUyZDc1MmYyYzRhZDg4OWYxN2Y5ZjlhODU1YTE2IiwidXNlcl9pZCI6IjIifQ.jS6G7M0mkP-GkXFJ1Xj8oQjm7HTK9DjGkZdHnc3TvJw
+###
+
+POST  http://127.0.0.1:8000/api/token/refresh/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2NzAxNjQ5MCwiaWF0IjoxNzY2OTMwMDkwLCJqdGkiOiIwNTYyYWQ0YjMzOGU0ZjgyOGVlYTlmMTFkYTA5ZTY1ZiIsInVzZXJfaWQiOiIyIn0.UovoG_GqRDjqUP5Tr03OJrv7KUE52v6hBb3EMOdW4WI"
+}
+
+###
+
+GET http://127.0.0.1:8000/orders/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDAwODIwLCJpYXQiOjE3NjcwMDA1MjAsImp0aSI6IjNkYzY3ZjFjMzdjZTRjNDdiODlmODc0MjY2YTUxZTY1IiwidXNlcl9pZCI6IjEifQ.GeVgPfd5hlAIuyaOJmSECx4vxYhb4xAQEC80cvcwQxk
+
+###
+
+POST http://127.0.0.1:8000/orders/ HTTP/1.1
+Content-Type: application/json
+Authorization:  Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDc0MjExLCJpYXQiOjE3NjcwNzA2MTEsImp0aSI6ImM4ZmI2Y2JkYWJkYjQwOTRiZjIwZjBmNjVhMTgwZjUyIiwidXNlcl9pZCI6IjEifQ.Mg58HRDIn6vc4IOQUz8oafTjrcYjKxAENFXwo8t8Jz0
+
+{
+  "status":"Confirmed",
+  "items":[
+    {
+      "product":4,
+      "quantity":4
+    }
+  ]
+}
+
+###
+
+PUT http://127.0.0.1:8000/orders/c86003a8-8cec-46ba-a386-00ddf21ea46f/ HTTP/1.1
+Content-Type: application/json
+Authorization:  Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDA5MTM2LCJpYXQiOjE3NjcwMDg4MzYsImp0aSI6IjQ2NzBlZGVlNWEzNDRiMGI4M2E2ZGIxYzYzNzhmM2VhIiwidXNlcl9pZCI6IjEifQ.jU40-GIvyJb-rpF7lWU7OJHdfjHvTaq6RLQ7LBf6ktY
+
+{
+  "status":"Pending",
+  "items":[
+    {
+      "product":3,
+      "quantity":2
+    }
+  ]
+}
+
+###
+
+DELETE  http://127.0.0.1:8000/orders/c86003a8-8cec-46ba-a386-00ddf21ea46f/ HTTP/1.1
+Content-Type: application/json
+Authorization:  Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY3MDA5MTM2LCJpYXQiOjE3NjcwMDg4MzYsImp0aSI6IjQ2NzBlZGVlNWEzNDRiMGI4M2E2ZGIxYzYzNzhmM2VhIiwidXNlcl9pZCI6IjEifQ.jU40-GIvyJb-rpF7lWU7OJHdfjHvTaq6RLQ7LBf6ktY
+
